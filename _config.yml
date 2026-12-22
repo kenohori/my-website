@@ -3,3 +3,9 @@ title: Ken Arroyo Ohori
 # Production site. The old university URL (3d.bk.tudelft.nl/ken) 301s here.
 url: https://ken.mx
 baseurl: ""
+
+# Development-only files that should not be published to the web root.
+exclude:
+  - AGENTS.md
+  - deploy.sh
+  - README.md

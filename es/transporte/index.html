@@ -8,10 +8,9 @@ map: true
 
 <div id="map" style="height: 600px;"></div>
 <script>
-	mapboxgl.accessToken = 'pk.eyJ1Ijoia2Vub2hvcmkiLCJhIjoiTlQyblc2ayJ9.cxdc2HKXV1ZsDL5A-GSHFA';
-	var map = new mapboxgl.Map({
+	var map = new maplibregl.Map({
     container: 'map',
-    style: 'mapbox://styles/kenohori/cim26ubbi00rfcglvpywl2k9w',
+    style: 'https://api.maptiler.com/maps/47a11a62-e38e-4021-a133-9aecd60c679a/style.json?key=wyRKCoUfzSqmjQWaOFIp',
     center: [-99.14, 19.47],
     zoom: 10.0
 	});
